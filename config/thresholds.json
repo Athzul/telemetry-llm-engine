@@ -1,0 +1,77 @@
+{
+  "description": "Generic industrial turbine/generator sensor monitoring matrix and threshold configuration. Customize for your own equipment.",
+  "parameter_matrix": {
+    "THRUST BEARING TEMP": {
+      "max": true, "min": false, "avg": true,
+      "alarm": true, "trip": true, "delta_alarm": true, "delta_trip": true
+    },
+    "GUIDE BEARING TEMP": {
+      "max": true, "min": false, "avg": true,
+      "alarm": true, "trip": true, "delta_alarm": true, "delta_trip": true
+    },
+    "STATOR WINDING A": {
+      "max": true, "min": false, "avg": true,
+      "alarm": true, "trip": true, "delta_alarm": true, "delta_trip": true
+    },
+    "STATOR WINDING B": {
+      "max": true, "min": false, "avg": true,
+      "alarm": true, "trip": true, "delta_alarm": true, "delta_trip": true
+    },
+    "STATOR WINDING C": {
+      "max": true, "min": false, "avg": true,
+      "alarm": true, "trip": true, "delta_alarm": true, "delta_trip": true
+    },
+    "COOLING AIR OUTLET": {
+      "max": true, "min": false, "avg": true,
+      "alarm": true, "trip": false, "delta_alarm": true, "delta_trip": false
+    },
+    "TRANSFORMER WINDING TEMP": {
+      "max": true, "min": false, "avg": true,
+      "alarm": true, "trip": true, "delta_alarm": true, "delta_trip": true
+    },
+    "PHASE CURRENT A": {
+      "max": true, "min": false, "avg": true,
+      "alarm": false, "trip": false, "delta_alarm": false, "delta_trip": false
+    },
+    "EXCITATION CURRENT": {
+      "max": true, "min": false, "avg": true,
+      "alarm": true, "trip": true, "delta_alarm": true, "delta_trip": true
+    },
+    "GENERATOR VOLTAGE": {
+      "max": true, "min": true, "avg": true,
+      "alarm": false, "trip": false, "delta_alarm": false, "delta_trip": false
+    },
+    "ACTIVE POWER (MW)": {
+      "max": true, "min": true, "avg": true,
+      "alarm": false, "trip": false, "delta_alarm": false, "delta_trip": false
+    },
+    "REACTIVE POWER (MVAR)": {
+      "max": true, "min": true, "avg": true,
+      "alarm": false, "trip": false, "delta_alarm": false, "delta_trip": false
+    },
+    "FLOW RATE (M3/S)": {
+      "max": true, "min": false, "avg": true,
+      "alarm": false, "trip": false, "delta_alarm": false, "delta_trip": false
+    },
+    "FREQUENCY (HZ)": {
+      "max": true, "min": true, "avg": true,
+      "alarm": true, "trip": true, "delta_alarm": false, "delta_trip": false
+    },
+    "ROTATION SPEED (RPM)": {
+      "max": true, "min": false, "avg": true,
+      "alarm": false, "trip": true, "delta_alarm": false, "delta_trip": false
+    }
+  },
+  "limits": {
+    "THRUST BEARING TEMP": { "alarm": 75.0, "trip": 85.0, "unit": "°C" },
+    "GUIDE BEARING TEMP": { "alarm": 70.0, "trip": 80.0, "unit": "°C" },
+    "STATOR WINDING A": { "alarm": 115.0, "trip": 135.0, "unit": "°C" },
+    "STATOR WINDING B": { "alarm": 115.0, "trip": 135.0, "unit": "°C" },
+    "STATOR WINDING C": { "alarm": 115.0, "trip": 135.0, "unit": "°C" },
+    "COOLING AIR OUTLET": { "alarm": 65.0, "trip": null, "unit": "°C" },
+    "TRANSFORMER WINDING TEMP": { "alarm": 110.0, "trip": 130.0, "unit": "°C" },
+    "EXCITATION CURRENT": { "alarm": 650.0, "trip": 750.0, "unit": "A" },
+    "FREQUENCY (HZ)": { "alarm": 51.0, "trip": 52.0, "unit": "Hz" },
+    "ROTATION SPEED (RPM)": { "alarm": null, "trip": 330.0, "unit": "RPM" }
+  }
+}
